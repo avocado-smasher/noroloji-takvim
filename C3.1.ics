@@ -290,14 +290,14 @@ DESCRIPTION:Konferans Salonu 1 · Prof. Dr. İrsel Tezer Filik\nKüçük
 END:VEVENT
 BEGIN:VEVENT
 UID:C3.1-0212-0@noroloji-staji
-DTSTAMP:20261122T132500Z
-SEQUENCE:1
-DTSTART:20261202T060000Z
-DTEND:20261202T073000Z
+DTSTAMP:20261201T191000Z
+SEQUENCE:2
+DTSTART:20261202T063000Z
+DTEND:20261202T080000Z
 SUMMARY:Muayene dersi
 LOCATION:Bölüm 74 Seminer Odası
-DESCRIPTION:Bölüm 74 Seminer Odası · Gelebilecek hocalar: A. Tuncer\,
-  Doruk Arslan\, Özge Berna Gültekin\nKüçük grup C3.1
+DESCRIPTION:Bölüm 74 Seminer Odası · Hoca: A. Tuncer\nKüçük grup C
+ 3.1
 END:VEVENT
 BEGIN:VEVENT
 UID:C3.1-0212-1@noroloji-staji
