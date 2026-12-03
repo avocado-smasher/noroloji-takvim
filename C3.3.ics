@@ -300,17 +300,6 @@ DESCRIPTION:Bölüm 74 Seminer Odası · Hoca: A. Tuncer\nKüçük grup C
  3.3
 END:VEVENT
 BEGIN:VEVENT
-UID:C3.3-0212-1@noroloji-staji
-DTSTAMP:20261114T090000Z
-DTSTART:20261202T103000Z
-DTEND:20261202T113000Z
-SUMMARY:Motor ve Duyu Kaybı Olan Hastaya Yaklaşım: Lokalizasyon & Peri
- ferik Nöropatiler
-LOCATION:Konferans Salonu 1
-DESCRIPTION:Konferans Salonu 1 · Prof. Dr. Çağrı Mesut Temuçin\nKü
- çük grup C3.3
-END:VEVENT
-BEGIN:VEVENT
 UID:C3.3-0312-0@noroloji-staji
 DTSTAMP:20261122T132500Z
 SEQUENCE:1
@@ -326,7 +315,18 @@ UID:C3.3-0312-1@noroloji-staji
 DTSTAMP:20261114T090000Z
 DTSTART:20261203T103000Z
 DTEND:20261203T113000Z
-SUMMARY:Demans + Nörolojik Muayene: Mental Muayene
+SUMMARY:Demans
+LOCATION:Konferans Salonu 1
+DESCRIPTION:Konferans Salonu 1 · Dr. Öğr. Üyesi Ezgi Yetim Arsava\nK
+ üçük grup C3.3
+END:VEVENT
+BEGIN:VEVENT
+UID:C3.3-0312-mm@noroloji-staji
+DTSTAMP:20261203T113000Z
+SEQUENCE:1
+DTSTART:20261203T113000Z
+DTEND:20261203T123000Z
+SUMMARY:Nörolojik Muayene: Mental Muayene
 LOCATION:Konferans Salonu 1
 DESCRIPTION:Konferans Salonu 1 · Dr. Öğr. Üyesi Ezgi Yetim Arsava\nK
  üçük grup C3.3

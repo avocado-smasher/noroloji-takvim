@@ -295,17 +295,6 @@ DESCRIPTION:Saat ve yer belgede yok (09:00–12:00 varsayıldı)\nKüçü
  k grup B4.4
 END:VEVENT
 BEGIN:VEVENT
-UID:B4.4-0212-1@noroloji-staji
-DTSTAMP:20261114T090000Z
-DTSTART:20261202T103000Z
-DTEND:20261202T113000Z
-SUMMARY:Motor ve Duyu Kaybı Olan Hastaya Yaklaşım: Lokalizasyon & Peri
- ferik Nöropatiler
-LOCATION:Konferans Salonu 1
-DESCRIPTION:Konferans Salonu 1 · Prof. Dr. Çağrı Mesut Temuçin\nKü
- çük grup B4.4
-END:VEVENT
-BEGIN:VEVENT
 UID:B4.4-0312-0@noroloji-staji
 DTSTAMP:20261114T090000Z
 DTSTART:20261203T060000Z
@@ -320,7 +309,18 @@ UID:B4.4-0312-1@noroloji-staji
 DTSTAMP:20261114T090000Z
 DTSTART:20261203T103000Z
 DTEND:20261203T113000Z
-SUMMARY:Demans + Nörolojik Muayene: Mental Muayene
+SUMMARY:Demans
+LOCATION:Konferans Salonu 1
+DESCRIPTION:Konferans Salonu 1 · Dr. Öğr. Üyesi Ezgi Yetim Arsava\nK
+ üçük grup B4.4
+END:VEVENT
+BEGIN:VEVENT
+UID:B4.4-0312-mm@noroloji-staji
+DTSTAMP:20261203T113000Z
+SEQUENCE:1
+DTSTART:20261203T113000Z
+DTEND:20261203T123000Z
+SUMMARY:Nörolojik Muayene: Mental Muayene
 LOCATION:Konferans Salonu 1
 DESCRIPTION:Konferans Salonu 1 · Dr. Öğr. Üyesi Ezgi Yetim Arsava\nK
  üçük grup B4.4
